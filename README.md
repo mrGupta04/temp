@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ExamDuo Frontend Internship Task
 
-## Getting Started
+Duolingo-inspired Leaderboard screen built with Next.js and Material UI.
 
-First, run the development server:
+The implementation focuses on the middle leaderboard section, right-side status panel interaction, and required UI states from the assignment.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Tech Stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Next.js (App Router)
+- React
+- TypeScript
+- Material UI (MUI)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features Implemented
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. Leaderboard UI
 
-## Learn More
+- User rank positions
+- User avatars with status indicators
+- XP values on the right side of each row
+- Promotion zone separator
+- Current user row highlight
 
-To learn more about Next.js, take a look at the following resources:
+### 2. Yet to Do a Lesson State
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Placeholder leaderboard rows
+- Prompt text for lesson completion
+- Start lesson call-to-action
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 3. Emoji Status Update
 
-## Deploy on Vercel
+- Emoji selector panel on the right
+- Click-to-update status emoji
+- Selected emoji reflected in the profile status indicator and current user row
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 4. Responsive Layout (Brownie Points)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Desktop: full composition with sidebar + leaderboard + status panel
+- Tablet and mobile: stacked layout with adaptive spacing and sizing
+
+## Project Structure
+
+src
+- app
+	- layout.tsx
+	- page.tsx
+	- globals.css
+- components
+	- leaderboard
+		- LeaderboardScreen.tsx
+		- LeaderboardRow.tsx
+		- EmptyLeaderboardState.tsx
+		- EmojiStatusPanel.tsx
+		- LeftSidebar.tsx
+		- types.ts
+- theme
+	- theme.ts
+
+## Run Locally
+
+1. Install dependencies
+
+	 npm install
+
+2. Start development server
+
+	 npm run dev
+
+3. Open
+
+	 http://localhost:3000
+
+## Quality Checks
+
+- Lint
+
+	npm run lint
+
+- Production build
+
+	npm run build
+
+## Evaluation Mapping
+
+- UI accuracy: implemented with screenshot-driven spacing, colors, and component composition
+- Component modularity: split into reusable leaderboard-specific components
+- Code quality and structure: typed models, clean separation of UI sections
+- Handling of UI states: active leaderboard, yet-to-do state, emoji updates
+
+## Notes
+
+- Left sidebar is implemented, though optional per task statement.
+- The UI is optimized for close visual similarity to the provided references.
